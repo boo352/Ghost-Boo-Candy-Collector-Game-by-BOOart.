@@ -1,0 +1,44 @@
+﻿body {
+    background: linear-gradient(to bottom, #fdfbfb, #ebedee);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    color: #333;
+    text-align: center;
+}
+
+#game-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #ff4081;
+    text-shadow: 2px 2px #ffc1e3;
+}
+
+#gameCanvas {
+    background-color: #b3e5fc;
+    border: 3px solid #ff4081;
+    border-radius: 15px;
+}
+
+#game-info {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    font-size: 1.2em;
+    color: #444;
+}
+
+#game-messages {
+    margin-top: 15px;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #ff9800;
+}
